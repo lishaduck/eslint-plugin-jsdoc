@@ -1,6 +1,12 @@
-ignoredBuiltDependencies:
-  - core-js
-  - core-js-pure
-  - unrs-resolver
+allowBuilds:
+  core-js: false
+  core-js-pure: false
+  unrs-resolver: false
+  re2: false
+
+overrides:
+  "@types/eslint": "-" # Interferes with eslint now
 
 shellEmulator: true
+
+strictDepBuilds: true
